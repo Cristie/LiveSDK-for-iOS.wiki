@@ -1,1 +1,8 @@
 Welcome to the https://github.com/Cristie/LiveSDK-for-iOS[LiveSDK-for-iOS] Wiki.
+
+
+https://developer.apple.com/account/#/overview/UKB9EW4XGJ[Cristie on Apple Developer Program]
+
+(c) 2018 Christine Sindelar. All Rights Reserved.
+
+
